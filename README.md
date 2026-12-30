@@ -15,4 +15,5 @@ Recommended specifications
 - 500 MB available storage
 - DirectX 12-capable graphics adapter with current drivers
 - Reliable internet connection
-These specifications are practical guidelines; they haven’t been verified across all hardware. Some features require compatible accounts, apps, devices, or Windows permissions.
+
+These specifications are practical guidelines, they haven’t been verified across all hardware. Some features require compatible accounts, apps, devices, or Windows permissions.
