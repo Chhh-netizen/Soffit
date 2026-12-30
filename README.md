@@ -8,6 +8,7 @@ Minimum specifications
 - Microsoft Edge WebView2 Runtime
 - DirectX 12-capable graphics adapter and driver for native Settings
 - Internet connection for online features and installation prerequisites
+
 Recommended specifications
 - Windows 11, 64-bit, with current updates
 - Dual-core 64-bit processor or better and 8 GB RAM
