@@ -1,0 +1,12 @@
+Third-Party License: rust-glass
+
+Soffit uses rust-glass v0.5.1, created by Mohammad Amara and contributors.
+
+Repository: https://github.com/MasterKPG/rust-glass
+License: MIT OR Apache-2.0
+
+Copyright (c) 2026 Mohammad Amara
+
+The full license texts are available in the rust-glass repository:
+- LICENSE-MIT
+- LICENSE-APACHE
