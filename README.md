@@ -14,6 +14,7 @@ Media Controls & Live Lyrics
 
 Calendar & Agenda Popup 
 <img width="676" height="264" alt="Calander pop up" src="https://github.com/user-attachments/assets/fc28657a-80f9-4835-8e85-613d4b1a0399" />
+
 - At-a-Glance Schedule: Clicking the island (when configured for calendar/agenda) expands into a split view showing the current date on the left, active or all-day events (for example, New Year's Day), and a full monthly calendar grid on the right with today highlighted.
 
 Hover & Click Interactions 
