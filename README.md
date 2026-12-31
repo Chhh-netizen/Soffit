@@ -14,8 +14,7 @@ Media Controls & Live Lyrics
 
 Calendar & Agenda Popup 
 <img width="676" height="264" alt="Calander pop up" src="https://github.com/user-attachments/assets/fc28657a-80f9-4835-8e85-613d4b1a0399" />
-
-At-a-Glance Schedule: Clicking the island (when configured for calendar/agenda) expands into a split view showing the current date on the left, active or all-day events (for example, New Year's Day), and a full monthly calendar grid on the right with today highlighted.
+- At-a-Glance Schedule: Clicking the island (when configured for calendar/agenda) expands into a split view showing the current date on the left, active or all-day events (for example, New Year's Day), and a full monthly calendar grid on the right with today highlighted.
 
 Hover & Click Interactions 
 <img width="676" height="264" alt="Calander pop up" src="https://github.com/user-attachments/assets/2eb199d5-12d9-499f-84af-1f2ee9ecce9f" /><img width="800" height="266" alt="currunt playing music" src="https://github.com/user-attachments/assets/21d1e6cd-0146-4e0b-a4c1-1190ef28c606" /><img width="778" height="248" alt="Duo" src="https://github.com/user-attachments/assets/b44bd96c-1b78-4645-b8d5-414fc867bc6f" />
